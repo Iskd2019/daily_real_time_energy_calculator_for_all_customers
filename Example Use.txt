@@ -1,0 +1,8 @@
+$BASE = "C:\Users\usr_p013\Desktop\test_get_energy_bill"
+
+python "$BASE\build_daily_cost_report_patched.py" `
+     --usage-root "$BASE" `
+     --usage-pattern "IntervalData*.csv" `
+     --price-files "$BASE\LMP\LMP2023.csv" "$BASE\LMP\LMP2024.csv" "$BASE\LMP\LMP2025.csv" `
+     --mapping "$BASE\ESIID_and_Load_Zone.xlsx" `
+     --out-root "$BASE\Reports"
